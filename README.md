@@ -6,9 +6,9 @@ AI researcher at **Polytechnique Montréal** (graduating May 2028), working on L
 
 ## Research
 
-- **[Tabula Non Rasa](https://github.com/Echopraxic/machine-unlearning)**: tells real removal from suppression in LLM unlearning, using a never-injected control. Six unlearning methods, weight-relearning and query attacks, and a pre-registered analysis plan with a hash-chained audit trail. Results cover 1–3B models; a 7B arm (FSDP across 2 GPUs) is in progress.
-- **[Explainable skin-cancer detection](https://github.com/Echopraxic/medirai-xai)** (Mitacs × MedirAI, Sept 2026 – Jan 2027, in progress): I own the explanation stream. Per-prediction TreeSHAP concepts from one-vs-all trees, narrated by an open-source LLM (vLLM), with a rule-based verifier and planned clinician review. It builds on a shared pipeline with a ResNet50 classifier, uncertainty and deferral, and runs on Calcul Québec clusters.
-- **[Xylose-selective strain design](https://github.com/Echopraxic/ncrassa-xylose-selective-design)**: an exhaustive cut-set search over a genome-scale metabolic model, with a completeness certificate and Zenodo-archived releases. Manuscript in preparation.
+- **[Tabula Non Rasa](https://github.com/Echopraxic/machine-unlearning)**: tells real removal from suppression in LLM unlearning, using three technical domains and a never-injected control. Six unlearning methods, weight-relearning and query attacks, and a pre-registered analysis plan with a hash-chained audit trail. Results cover 1–3B models; a 7B arm (FSDP across 2 GPUs) is in progress.
+- **[Explainable skin-cancer detection](https://github.com/Echopraxic/medirai-xai)** (Mitacs × MedirAI, Sept 2026 – Jan 2027, in progress): I developed the explanation stream. Per-prediction TreeSHAP concepts from one-vs-all trees, narrated by an open-source LLM (vLLM), with a rule-based verifier and planned clinician review. It builds on a shared pipeline with a ResNet50 classifier, uncertainty and deferral, and runs on Calcul Québec clusters.
+- **[Xylose-selective strain design](https://github.com/Echopraxic/ncrassa-xylose-selective-design)**: an exhaustive cut-set search over a genome-scale metabolic model, with a completeness certificate and Zenodo-archived releases. Manuscript under review.
 
 ## Apps
 
