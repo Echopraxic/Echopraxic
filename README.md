@@ -10,7 +10,7 @@ AI researcher at **Polytechnique Montréal** (graduating May 2028), working on L
 - **[Explainable skin-cancer detection](https://github.com/Echopraxic/medirai-xai)** (Mitacs × MedirAI, Sept 2026 – Jan 2027, in progress): I own the explanation stream. Per-prediction TreeSHAP concepts from one-vs-all trees, narrated by an open-source LLM (vLLM), with a rule-based verifier and planned clinician review. It builds on a shared pipeline with a ResNet50 classifier, uncertainty and deferral, and runs on Calcul Québec clusters.
 - **[Xylose-selective strain design](https://github.com/Echopraxic/ncrassa-xylose-selective-design)**: an exhaustive cut-set search over a genome-scale metabolic model, with a completeness certificate and Zenodo-archived releases. Manuscript in preparation.
 
-## Products
+## Apps
 
 - **[Lyceum](https://github.com/Echopraxic/lyceum)**: turns any LLM chat into a full course with readings, tests, grades and a schedule. Local-first, with an offline Android app that syncs. TypeScript monorepo, CI and end-to-end tests.
 - **[Tournacent](https://github.com/Echopraxic/tournacentV2)**: a financial-literacy challenge app where friends compete on savings and no-spend challenges. Server-side task verification, Supabase with audited row-level security, Plaid in sandbox, and written compliance and privacy policies. React Native + Expo.
